@@ -1,0 +1,28 @@
+{
+  "name": "animation-styles-skill",
+  "description": "12 handmade animation styles for Claude Code, every frame in code.",
+  "owner": {
+    "name": "Charlie Hills",
+    "url": "https://charliehills.ai"
+  },
+  "plugins": [
+    {
+      "name": "animation-styles-skill",
+      "source": ".",
+      "version": "1.0.0",
+      "description": "Animate any subject in 12 handmade styles (wool, clay, toy bricks, marble and more) using only code. The subject comes apart and gets rebuilt from its own material. Blender for the 3D styles, the browser for the flat ones.",
+      "metadata": {
+        "categories": [
+          "design"
+        ],
+        "tags": [
+          "animation",
+          "blender",
+          "motion graphics",
+          "gif",
+          "generative art"
+        ]
+      }
+    }
+  ]
+}

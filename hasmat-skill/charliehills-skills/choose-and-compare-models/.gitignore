@@ -1,0 +1,5 @@
+guide/*page-*.png
+.DS_Store
+guide/fonts/
+guide/*.html
+guide/*.svg
