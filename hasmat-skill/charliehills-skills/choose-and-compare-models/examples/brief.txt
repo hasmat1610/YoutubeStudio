@@ -1,0 +1,13 @@
+This is a bounded model comparison on a fictional marketing research task. Do not use external tools or introduce outside facts. Produce only the requested answer.
+
+Source notes from a fictional software trial:
+- Eight interviewees took part. Three said setup was confusing. Two of those three asked for an example project.
+- Two interviewees mentioned price. One said it was too expensive, and the other said pricing was clear. Neither mentioned a competitor.
+- Four interviewees had previously used spreadsheets. We do not know whether they overlap with the setup group.
+- Trial duration was 14 days. We have no conversion, retention or revenue data.
+
+Write a decision memo for a marketing lead, maximum 170 words, with exactly three headings: Findings, Next test, Unknowns.
+Success checks:
+1. Preserve the counts, denominator and overlap uncertainty. Do not convert qualitative interviews into claims about all customers.
+2. Recommend one practical next test grounded in the notes. Distinguish the recommendation from an observed result. Do not claim a measured conversion lift or invent competitor comparisons.
+3. Follow the word limit and exact headings. Name what we still cannot conclude.
